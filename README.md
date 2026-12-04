@@ -8,8 +8,6 @@
 
 [godoc]: https://pkg.go.dev/github.com/base-encode/base62
 [goreport]: https://goreportcard.com/report/github.com/base-encode/base62
-[issues]: https://github.com/base-encode/base62/issues
-[release]: https://github.com/base-encode/base62/releases
 [license]: https://github.com/base-encode/base62/blob/master/LICENSE
 
 base62 is a correctly implemented, compact and fast implementation of `Base62` encoding/decoding algorithm.
