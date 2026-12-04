@@ -1,16 +1,16 @@
 # base62
 
 [![GoDoc](https://img.shields.io/badge/api-Godoc-blue.svg)][godoc]
-[![Go Report Card](https://goreportcard.com/badge/github.com/jxskiss/base62)][goreport]
-[![Issues](https://img.shields.io/github/issues/jxskiss/base62.svg)][issues]
-[![GitHub release](http://img.shields.io/github/release/jxskiss/base62.svg)][release]
+[![Go Report Card](https://goreportcard.com/badge/github.com/base-encode/base62)][goreport]
+[![Issues](https://img.shields.io/github/issues/base-encode/base62.svg)][issues]
+[![GitHub release](http://img.shields.io/github/release/base-encode/base62.svg)][release]
 [![MIT License](http://img.shields.io/badge/license-MIT-blue.svg)][license]
 
-[godoc]: https://pkg.go.dev/github.com/jxskiss/base62
-[goreport]: https://goreportcard.com/report/github.com/jxskiss/base62
-[issues]: https://github.com/jxskiss/base62/issues
-[release]: https://github.com/jxskiss/base62/releases
-[license]: https://github.com/jxskiss/base62/blob/master/LICENSE
+[godoc]: https://pkg.go.dev/github.com/base-encode/base62
+[goreport]: https://goreportcard.com/report/github.com/base-encode/base62
+[issues]: https://github.com/base-encode/base62/issues
+[release]: https://github.com/base-encode/base62/releases
+[license]: https://github.com/base-encode/base62/blob/master/LICENSE
 
 base62 is a correctly implemented, compact and fast implementation of `Base62` encoding/decoding algorithm.
 It is inspired by the [java implementation by glowfall](https://github.com/glowfall/base62).
@@ -170,7 +170,7 @@ and decoding data of arbitrary length.
 This library guarantees that it can correctly decode data encoded by itself.
 
 The encoded result is not compatible with BigInt based algorithm,
-(e.g. [saltpack/encoding/basex, GMP and GnuPG](https://github.com/jxskiss/base62/issues/2)).
+(e.g. [saltpack/encoding/basex, GMP and GnuPG](https://github.com/base-encode/base62/issues/2)).
 
 The algorithm may be ported to other languages in future (if someone does a porting,
 I'm glad to link it here :-) ).
