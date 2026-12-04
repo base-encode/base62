@@ -2,12 +2,12 @@
 
 [![GoDoc](https://img.shields.io/badge/api-Godoc-blue.svg)][godoc]
 [![Go Report Card](https://goreportcard.com/badge/github.com/base-encode/base62)][goreport]
-[![Issues](https://img.shields.io/github/issues/base-encode/base62.svg)][issues]
-[![GitHub release](http://img.shields.io/github/release/base-encode/base62.svg)][release]
 [![MIT License](http://img.shields.io/badge/license-MIT-blue.svg)][license]
 
 [godoc]: https://pkg.go.dev/github.com/base-encode/base62
 [goreport]: https://goreportcard.com/report/github.com/base-encode/base62
+[issues]: https://github.com/base-encode/base62/issues
+[release]: https://github.com/base-encode/base62/releases
 [license]: https://github.com/base-encode/base62/blob/master/LICENSE
 
 base62 is a correctly implemented, compact and fast implementation of `Base62` encoding/decoding algorithm.
